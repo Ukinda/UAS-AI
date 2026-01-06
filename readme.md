@@ -21,6 +21,6 @@ Proyek ini menggunakan dataset ulasan pakaian wanita untuk membandingkan dua alg
 ## [cite_start]Struktur Folder di GitHub
 
 - 📦 UAS-AI
-  - ┣ 📜 dataset.csv
+  - ┣ 📜 Womens Clothing E-Commerce Reviews.csv
   - ┣ 📜 README.md
   - ┣ 📜 uas-praktek.ipynb
